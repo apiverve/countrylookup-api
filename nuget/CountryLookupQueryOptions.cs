@@ -11,7 +11,7 @@ namespace APIVerve.API.CountryLookup
     public class CountryLookupQueryOptions
     {
         /// <summary>
-        /// The Country name or ISO code of the country for which you want to get the data (e.g., USA)
+        /// The country name or ISO code to look up (e.g., USA). Native names (Deutschland, España), dotted codes (U.S., U.K.) and England, Scotland, Wales or Northern Ireland are accepted
         /// </summary>
         [JsonProperty("country")]
         public string Country { get; set; }
