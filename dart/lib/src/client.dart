@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/countrylookup?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [country] (required) - The Country name or ISO code of the country for which you want to get the data (e.g., USA)
+/// * [country] (required) - The country name or ISO code to look up (e.g., USA). Native names (Deutschland, España), dotted codes (U.S., U.K.) and England, Scotland, Wales or Northern Ireland are accepted
 /// * [majorcities] - Specify if you would like to return all major cities of the country found
 /// * [details] - Set to true to add demonyms, land area in square kilometers, and UN membership to each country
 class CountrylookupClient {
